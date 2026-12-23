@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
 On Sunday nobody wants to be looking for a file during the opening hymn. OurWorship lets you put everything in order
@@ -32,11 +32,11 @@ beforehand, and during the service you only press "Next".
 - **Ask for what you need in plain words.** "Find Sunday's readings and put them in order", "Make the psalm's text
   larger". The built-in assistant does it.
 
-## Start from a service, not from a blank screen
-
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
+
+## Start from a service, not from a blank screen
 
 | Template | When to use it |
 |---|---|
@@ -50,7 +50,7 @@ Five steps take you from the readings to the recording: prepare, music, test, ce
 Four themes change the whole look with one click: Stained glass, Advent, Stone and Vigil.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
+  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
 </p>
 
 Songs and their lyrics may be protected by copyright. Check that you may show and stream the ones you use.

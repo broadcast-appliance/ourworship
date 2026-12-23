@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Iglesias</h1>
+<h1 align="center">OurWorship</h1>
 
 <p align="center">
   <strong>The music, the readings and the cameras, ready in one place.</strong><br>
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
-On Sunday nobody wants to be looking for a file during the opening hymn. Iglesias lets you put everything in order
+On Sunday nobody wants to be looking for a file during the opening hymn. OurWorship lets you put everything in order
 beforehand, and during the service you only press "Next".
 
 ## What you can do
@@ -34,6 +34,10 @@ beforehand, and during the service you only press "Next".
 
 ## Start from a service, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
 | **Mass** | Readings, hymns and homily |
@@ -46,7 +50,7 @@ Five steps take you from the readings to the recording: prepare, music, test, ce
 Four themes change the whole look with one click: Stained glass, Advent, Stone and Vigil.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 Songs and their lyrics may be protected by copyright. Check that you may show and stream the ones you use.
@@ -61,12 +65,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/iglesias.git
+git clone https://github.com/broadcast-appliance/ourworship.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../iglesias/BASE)"
+git checkout "$(cat ../ourworship/BASE)"
 make deps
-make app VERSION_ARCHIVO=../iglesias/version.json BUILD_DIR=build/iglesias
+make app VERSION_ARCHIVO=../ourworship/version.json BUILD_DIR=build/ourworship
 ```
 
 These commands are for a Mac. The
@@ -82,7 +86,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Iglesias is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurWorship is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.

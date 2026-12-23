@@ -3,9 +3,17 @@
 La ventana de quien transmite una misa, un culto o una celebración.
 
 Es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance): el mismo motor,
-con una ventana ordenada por pasos y solo lo que hace falta. Trae las plantillas de:
+con una ventana hecha para ese trabajo y solo lo que hace falta. Trae las plantillas de:
 
+- Misa
+- Culto con alabanza
+- Casamiento
 - Ceremonia religiosa o celebración
+
+Temas para elegir con un toque: Vitral, Adviento, Piedra y Vigilia.
+
+Trae un asistente al que se le pide en palabras. La primera vez se elige con qué anda: Claude o
+Antigravity con la cuenta de cada persona o, en «Avanzado», OpenCode o una clave de API.
 
 ## Este repositorio
 

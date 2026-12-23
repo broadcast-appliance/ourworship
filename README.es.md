@@ -65,12 +65,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/iglesias.git
+git clone https://github.com/broadcast-appliance/ourworship.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../iglesias/BASE)"
+git checkout "$(cat ../ourworship/BASE)"
 make deps
-make app VERSION_ARCHIVO=../iglesias/version.json BUILD_DIR=build/iglesias
+make app VERSION_ARCHIVO=../ourworship/version.json BUILD_DIR=build/ourworship
 ```
 
 Estos comandos son para Mac. La

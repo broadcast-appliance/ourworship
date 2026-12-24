@@ -17,20 +17,34 @@
   <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
-El domingo nadie quiere estar buscando un archivo durante el canto de entrada. OurWorship te deja poner todo en orden
-antes, y durante la celebración solo apretás «Siguiente».
+Nadie quiere estar buscando un archivo mientras todos esperan para cantar. OurWorship te deja poner todo en orden antes, y
+durante la celebración alcanza con un botón grande que dice qué viene.
 
 ## Qué podés hacer
 
-- **Mostrar letras y lecturas en su momento.** Las cargás como láminas y las pasás con un botón.
-- **Seguir la celebración momento por momento.** Cada parte figura con lo que dura, así el que ayuda ese día sabe
-  qué sigue.
-- **Ordenar las canciones de antemano.** Con el volumen a mano.
-- **Pasar del altar al ambón con un clic.** Cada cámara es una miniatura.
-- **Llegar a los que no pudieron ir.** Transmitís por YouTube o Facebook, grabás la celebración y compartís una
-  página con las familias.
-- **Pedir lo que necesitás con tus palabras.** «Buscá las lecturas del domingo y ponelas en orden», «Poné el salmo
-  en letra más grande». El asistente incluido lo hace.
+- **Mostrar la letra por estrofa.** Repetís el estribillo, salteás una estrofa o dejás la pantalla limpia con un botón.
+- **Llevar la letra al proyector.** El mismo botón la pasa en la sala y en la transmisión, o solo en la sala. Elegís los colores y
+  el tamaño; mientras la gente entra se ve el orden de hoy, y quienes cantan tienen su propio monitor.
+- **Guardar los cantos una sola vez.** Quedan para todas las semanas, y los que ya tenías en otro programa se traen juntos.
+  Al final, la lista de lo que se cantó sale lista para el informe de derechos.
+- **Cuidar los silencios.** Marcás los momentos de oración: la pantalla queda limpia y no sale nada por error.
+- **Tapar lo que no se transmite.** Un rato privado se tapa para las casas, imagen y sonido, y en la sala todo sigue.
+- **Cuidar a quien no quiere salir.** Las caras se pueden tapar en la transmisión. Ayuda, y no reemplaza pedir permiso.
+- **Imprimir la hoja del día.** El orden, las lecturas y quién lee cada una, en una hoja para repartir.
+- **Dejar resuelto el vivo de cada semana.** Cargás los horarios una vez, y el de la próxima celebración queda
+  armado en YouTube o en Facebook. Salir en vivo lo decidís vos.
+- **Repetir la semana anterior.** Con un toque queda lista para la próxima fecha, desde el principio.
+- **Terminar sin apuro.** Se tapan la imagen y el sonido antes de cortar: nadie escucha lo que se conversa después.
+- **Darle a la familia solo los votos.** Cada momento queda anotado mientras se graba, lo marcás con un toque si querés, y al
+  terminar se separa en su propio video, con la misma calidad.
+- **Transmitir en privado.** Un casamiento o una despedida va por YouTube con un enlace que solo ve quien lo recibe, y su página
+  también se cierra.
+- **Dar una página para seguir la celebración.** El video, el orden, los avisos y los horarios, con letra que se
+  puede agrandar. Se ve mientras el programa está abierto, y se puede guardar para subirla al sitio de la comunidad.
+- **Dejarle el lugar a otro.** Una lista de nueve puntos dice qué falta antes de empezar, para quien lo hace por
+  primera vez.
+- **Pedir lo que necesitás con tus palabras.** «Buscá las lecturas de esta semana y ponelas en orden», «Agregá un
+  canto para empezar». El asistente incluido lo hace.
 
 <p align="center">
   <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
@@ -40,14 +54,14 @@ antes, y durante la celebración solo apretás «Siguiente».
 
 | Plantilla | Para cuándo |
 |---|---|
-| **Misa** | Lecturas, cantos y homilía |
+| **Celebración** | Cantos, lecturas y mensaje, en el orden de tu comunidad |
 | **Culto con alabanza** | Letras en pantalla y mensaje |
+| **Misa** | Lecturas, cantos y homilía |
 | **Casamiento** | Entrada, votos y familia lejos |
-| **Otra celebración** | Bautismo, oración o fiesta patronal |
 
-Cinco pasos te llevan desde las lecturas hasta la grabación: preparar, música, probar, celebrar y terminar.
+Seis pasos te llevan desde los cantos hasta la grabación: preparar, música, la sala, el vivo, probar y terminar.
 
-Cuatro temas cambian todo el aspecto con un clic: Vitral, Adviento, Piedra y Vigilia.
+Cuatro temas cambian todo el aspecto con un clic: Vitral, Violeta, Piedra y Noche.
 
 <p align="center">
   <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
